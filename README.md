@@ -1,26 +1,26 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Hüseyin Kutsi Balcı — Backend Development Student, Anadolu University, İzmir" width="100%" />
+  <img src="./assets/hero.svg" alt="Hüseyin Kutsi Balcı — Backend Development Student, Anadolu University, Eskişehir" width="100%" />
 </div>
 
 <br>
 
-**I write backend systems. Every number on this page is one I measured myself.**
+**I build backend projects with Claude Code: it writes the code; I own the requirements, the tests and the release. Every number on this page comes from a test run or a public record.**
 
 - **Top 10 of 1,348 teams** at the GSMA MENA Ignite Hackathon 2026 with
-  [HeatShield](https://github.com/kutsibalci/heatshield), which I built on my own on six Nokia Network as Code
+  [HeatShield](https://github.com/kutsibalci/heatshield), which I built as a one-person team, with Claude Code, on six Nokia Network as Code
   APIs and presented live to the jury. [Live demo](https://heatshield-demo.onrender.com/demo) ·
   [3-minute video](https://youtu.be/z1N6U4yv6xA)
-- **19 patches merged upstream** into **NASA** F´, CERN **ROOT**, **LLVM**, **Apache Kafka**, **NVIDIA**
+- **19 merged contributions upstream** (7 code, 12 docs) into **NASA** F´, CERN **ROOT**, **LLVM**, **Apache Kafka**, **NVIDIA**
   CUTLASS, the **.NET runtime**, **systemd**, **Apache Airflow**, the **Rust** compiler's GCC backend and the
   **VS Code** docs, in code I had never worked on before. [Details below](#open-source).
-- **Internship at Anadolu University's computer center (BAUM), summer 2026.** I wrote seven Redmine 7
+- **Internship at Anadolu University's computer center (BAUM), summer 2026.** I built seven Redmine 7
   plugins that turn it into a Jira-style tracker, and the bundle now has thirteen.
 - **A pre-accounting and logistics system with real users**, which I am still building, plus mobile
   apps in Flutter and React Native.
 - **Measured, not claimed.** Twenty simultaneous requests for one seat sell it exactly once. A second
   instance cut the watch-party engine's p95 from 258 ms to 14 ms.
 
-**I am looking for an internship or a junior backend position.** Based in İzmir, open to remote and hybrid.
+**I am looking for an internship, a part-time role now, or a junior backend position after I graduate in June 2027.** Based in Eskişehir.
 
 <br>
 
@@ -106,8 +106,7 @@ outcome.
 | | |
 |---|---|
 | [Course Registration System](https://github.com/kutsibalci/Course-Registration-System) | ASP.NET Core MVC app for course applications. Writing tests for it found five real defects, among them an admin area with no `[Authorize]` and plaintext passwords. |
-| [Coffee Shop Management](https://github.com/kutsibalci/Small-coffee-Shop-Management-App) | Windows Forms till for a small café. Making the ordering logic testable is how I found that two waiters could open two tabs on one table and only one got billed. |
-| Sefer Defteri <sub>PRIVATE</sub> | The driver's side of the accounting system. Expo, on-device SQLite, document expiry reminders. Works with no signal in a truck cab. |
+| Sefer Defteri <sub>PRIVATE</sub> | The driver's side of the accounting system. An early Expo skeleton with on-device SQLite; not in use yet. |
 | Minik Masal <sub>PRIVATE</sub> | Audio story player for small children, with a parent gate. Written twice: Flutter and Expo. |
 | Business Directory API <sub>PRIVATE</sub> | FastAPI service collecting business listings by province. Paginated endpoints, Alembic migrations, spreadsheet export. |
 | Pansuman Simulator <sub>PRIVATE</sub> | Unity training simulator for wound dressing. In progress. |
@@ -128,6 +127,6 @@ outcome.
 
 **[balcihkutsi@gmail.com](mailto:balcihkutsi@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/h%C3%BCseyinkutsibalci/)**
 
-<sub>İzmir, Türkiye · open to remote and hybrid</sub>
+<sub>Eskişehir, Türkiye · open to on-site, hybrid and remote</sub>
 
 </div>

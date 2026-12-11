@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Hüseyin Kutsi Balcı — Backend Development Student, Anadolu University, İzmir Türkiye. 8 upstream merges, 285 tests passing, 1 system with real users, 4 mobile apps.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Hüseyin Kutsi Balcı — Backend Development Student, Anadolu University, Eskişehir Türkiye. 19 upstream merges, 16 Google Play test releases, 1 system with real users, top 10 at GSMA MENA Ignite 2026.">
   <defs>
     <pattern id="hg" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#2a323d" fill-opacity="0.45"/>
@@ -57,7 +57,7 @@
   <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">
     <text class="r d1" x="44" y="72" font-size="30" font-weight="700" fill="#e8edf4" letter-spacing="-0.5">Hüseyin Kutsi Balcı</text>
     <text class="r d2" x="44" y="102" font-size="13.5" fill="#58a6ff" letter-spacing="0.5">Backend Development Student · Anadolu University</text>
-    <text class="r d3" x="44" y="126" font-size="12" fill="#8792a2">İzmir, Türkiye  ·  balcihkutsi@gmail.com</text>
+    <text class="r d3" x="44" y="126" font-size="12" fill="#8792a2">Eskişehir, Türkiye  ·  balcihkutsi@gmail.com</text>
 
     <g class="r d4">
       <rect x="44" y="144" width="212" height="22" rx="11" fill="#0d1a12" stroke="#1f4a2e"/>
@@ -74,8 +74,8 @@
         <text x="145" y="236" font-size="9.5" fill="#7a8595" letter-spacing="1.1">UPSTREAM MERGES</text>
       </g>
       <g class="r d6">
-        <text x="348" y="220" font-size="21" font-weight="700" fill="#e8edf4">466</text>
-        <text x="348" y="236" font-size="9.5" fill="#7a8595" letter-spacing="1.1">TESTS PASSING</text>
+        <text x="348" y="220" font-size="21" font-weight="700" fill="#e8edf4">16</text>
+        <text x="348" y="236" font-size="9.5" fill="#7a8595" letter-spacing="1.1">PLAY TEST RELEASES</text>
       </g>
       <g class="r d7">
         <text x="551" y="220" font-size="21" font-weight="700" fill="#e8edf4">1</text>
