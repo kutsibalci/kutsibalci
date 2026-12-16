@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Technology stack: languages, backend, data, mobile and real-time, infrastructure">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Technology stack: languages, backend, data, web and mobile, infrastructure">
   <defs>
     <pattern id="sg" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#2a323d" fill-opacity="0.4"/>
     </pattern>
     <clipPath id="sc"><rect x="0.5" y="0.5" width="899" height="239" rx="14"/></clipPath>
     <style>
-      @keyframes srise { from { opacity: 0; } to { opacity: 1; } }
       @keyframes swiden { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-      .col { opacity: 0; animation: srise .6s cubic-bezier(.2,.75,.3,1) forwards; }
-      .k1 { animation-delay: .10s } .k2 { animation-delay: .22s }
-      .k3 { animation-delay: .34s } .k4 { animation-delay: .46s }
-      .hr { transform-box: view-box; transform-origin: 36px 54px; animation: swiden .8s cubic-bezier(.2,.75,.3,1) both; }
-      @media (prefers-reduced-motion: reduce) { .col, .hr { opacity: 1; transform: none; animation: none; } }
+      /* Text columns carry no animation: GitHub never starts the clock in a README SVG. */
+      .hr { transform-box: view-box; transform-origin: 36px 54px; animation: swiden .8s cubic-bezier(.2,.75,.3,1) forwards; }
+      @media (prefers-reduced-motion: reduce) { .hr { transform: none; animation: none; } }
     </style>
   </defs>
 
@@ -28,11 +25,11 @@
     <g class="col k1" transform="translate(36, 84)">
       <text font-size="10" fill="#58a6ff" letter-spacing="1.4">LANGUAGES</text>
       <g font-size="12.5" fill="#dbe3ec">
-        <text y="28">C#</text>
-        <text y="50">Python</text>
-        <text y="72">TypeScript</text>
-        <text y="94">Dart</text>
-        <text y="116">SQL</text>
+        <text y="28">Python · TypeScript</text>
+        <text y="50">JavaScript · C#</text>
+        <text y="72">Dart · Ruby</text>
+        <text y="94">SQL</text>
+        <text y="116">GDScript</text>
       </g>
     </g>
     <line x1="196" y1="72" x2="196" y2="212" stroke="#1a2029"/>
@@ -40,10 +37,10 @@
     <g class="col k2" transform="translate(228, 84)">
       <text font-size="10" fill="#4db6ac" letter-spacing="1.4">BACKEND</text>
       <g font-size="12.5" fill="#dbe3ec">
-        <text y="28">ASP.NET Core · EF Core</text>
-        <text y="50">FastAPI · SQLAlchemy</text>
-        <text y="72">Node.js</text>
-        <text y="94">Celery</text>
+        <text y="28">FastAPI · SQLAlchemy</text>
+        <text y="50">ASP.NET Core · EF Core</text>
+        <text y="72">Ruby on Rails</text>
+        <text y="94">Node.js · Celery</text>
         <text y="116">REST · JWT</text>
       </g>
     </g>
@@ -52,8 +49,8 @@
     <g class="col k3" transform="translate(456, 84)">
       <text font-size="10" fill="#7fb069" letter-spacing="1.4">DATA &amp; MESSAGING</text>
       <g font-size="12.5" fill="#dbe3ec">
-        <text y="28">PostgreSQL · MySQL</text>
-        <text y="50">SQLite</text>
+        <text y="28">PostgreSQL · SQLite</text>
+        <text y="50">SQL Server · MySQL</text>
         <text y="72">Redis · Redis Lua</text>
         <text y="94">RabbitMQ</text>
         <text y="116">outbox · idempotency</text>
@@ -62,13 +59,13 @@
     <line x1="652" y1="72" x2="652" y2="212" stroke="#1a2029"/>
 
     <g class="col k4" transform="translate(684, 84)">
-      <text font-size="10" fill="#d4a259" letter-spacing="1.4">MOBILE · RT · INFRA</text>
+      <text font-size="10" fill="#d4a259" letter-spacing="1.4">WEB · MOBILE · INFRA</text>
       <g font-size="12.5" fill="#dbe3ec">
-        <text y="28">Flutter · React Native</text>
-        <text y="50">WebSocket · WebRTC</text>
-        <text y="72">Docker · Compose</text>
-        <text y="94">AWS EC2 · Linux</text>
-        <text y="116">GitHub Actions</text>
+        <text y="28">Next.js · React</text>
+        <text y="50">Flutter · React Native</text>
+        <text y="72">WebSocket · WebRTC</text>
+        <text y="94">Docker · GitHub Actions</text>
+        <text y="116">AWS EC2 · Linux</text>
       </g>
     </g>
   </g>

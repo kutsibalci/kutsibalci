@@ -47,7 +47,7 @@
       <rect x="85" y="142" width="60" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="115" y="155.5" text-anchor="middle">FastAPI</text>
       <rect x="151" y="142" width="55" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="178.5" y="155.5" text-anchor="middle">CAMARA</text>
       <rect x="212" y="142" width="82" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="253" y="155.5" text-anchor="middle">6 live APIs</text>
-      <rect x="300" y="142" width="71" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="335.5" y="155.5" text-anchor="middle">130 tests</text>
+      <rect x="300" y="142" width="71" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="335.5" y="155.5" text-anchor="middle">197 tests</text>
     </g>
   </g>
 </svg>

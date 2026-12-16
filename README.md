@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Hüseyin Kutsi Balcı — Backend Development Student, Anadolu University, Eskişehir" width="100%" />
+  <img src="./assets/hero.svg" alt="Hüseyin Kutsi Balcı — Full Stack Developer, Backend Development Student at Anadolu University, Eskişehir" width="100%" />
 </div>
 
 <br>
 
-**I build backend projects with Claude Code: it writes the code; I own the requirements, the tests and the release. Every number on this page comes from a test run or a public record.**
+**I'm a full stack developer studying backend development. I build with Claude Code: it writes the code; I own the requirements, the tests and the release. Every number on this page comes from a test run or a public record.**
 
 - **Top 10 of 1,348 teams** at the GSMA MENA Ignite Hackathon 2026 with
   [HeatShield](https://github.com/kutsibalci/heatshield), which I built as a one-person team, with Claude Code, on six Nokia Network as Code
@@ -15,12 +15,16 @@
   **VS Code** docs, in code I had never worked on before. [Details below](#open-source).
 - **Internship at Anadolu University's computer center (BAUM), summer 2026.** I built seven Redmine 7
   plugins that turn it into a Jira-style tracker, and the bundle now has thirteen.
-- **A pre-accounting and logistics system with real users**, which I am still building, plus mobile
-  apps in Flutter and React Native.
+- **Testing and security on a paid team job, August 2026.** [EKT Akademi](https://ektakademi.com) is a live training
+  platform and the first paid job two friends and I took on. They wrote the code; I audited the code, the site and
+  the server with Claude Code against OWASP WSTG, confirmed the findings on the live site and gave the team my
+  recommendations for fixing them.
+- **An accounting and logistics program used** at my family's trucking business, and an
+  **exam-prep app in closed testing on Google Play**: 12 testers, 16 releases, 1,500+ sourced questions.
 - **Measured, not claimed.** Twenty simultaneous requests for one seat sell it exactly once. A second
   instance cut the watch-party engine's p95 from 258 ms to 14 ms.
 
-**I am looking for an internship, a part-time role now, or a junior backend position after I graduate in June 2027.** Based in Eskişehir.
+**I am looking for an internship, a part-time role now, or a junior developer position after I graduate in June 2027.** Based in Eskişehir.
 
 <br>
 
@@ -79,22 +83,26 @@ outcome.
 <table>
   <tr>
     <td width="50%"><a href="https://github.com/kutsibalci/heatshield"><img src="./assets/card-heatshield.svg" alt="HeatShield" width="100%" /></a></td>
-    <td width="50%"><img src="./assets/card-redmine.svg" alt="Redmine 7 Plugins" width="100%" /></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/card-sinav.svg" alt="Sınav Motoru" width="100%" /></td>
     <td width="50%"><img src="./assets/card-onyuz.svg" alt="Ön Muhasebe ve Lojistik Takibi" width="100%" /></td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/card-lifegate.svg" alt="Life Gate" width="100%" /></td>
-    <td width="50%"><img src="./assets/card-analysis.svg" alt="File Analysis Service" width="100%" /></td>
+    <td width="50%"><img src="./assets/card-evrota.svg" alt="EV Rota" width="100%" /></td>
+    <td width="50%"><img src="./assets/card-sinav.svg" alt="SRC Exam Prep" width="100%" /></td>
   </tr>
   <tr>
+    <td width="50%"><img src="./assets/card-redmine.svg" alt="Redmine 7 Plugins" width="100%" /></td>
     <td width="50%"><a href="https://github.com/kutsibalci/arrivalguard"><img src="./assets/card-arrivalguard.svg" alt="ArrivalGuard" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/kutsibalci/concurrent-ticketing"><img src="./assets/card-ticketing.svg" alt="Concurrent Ticketing" width="100%" /></a></td>
   </tr>
   <tr>
+    <td width="50%"><a href="https://github.com/kutsibalci/concurrent-ticketing"><img src="./assets/card-ticketing.svg" alt="Concurrent Ticketing" width="100%" /></a></td>
     <td width="50%"><a href="https://github.com/kutsibalci/watch-party-sync-engine"><img src="./assets/card-watchparty.svg" alt="Watch Party Sync Engine" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/card-ownscreen.svg" alt="Ownscreen" width="100%" /></td>
+    <td width="50%"><img src="./assets/card-lifegate.svg" alt="Life Gate" width="100%" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/card-analysis.svg" alt="File Analysis Service" width="100%" /></td>
     <td width="50%"><img src="./assets/card-kurye.svg" alt="Kurye Rota" width="100%" /></td>
   </tr>
 </table>
@@ -105,8 +113,12 @@ outcome.
 
 | | |
 |---|---|
+| Şebeke Hafızası <sub>PRIVATE</sub> | In development. Will turn water outage notices into a failure-risk report for every neighbourhood. A local language model reads the notices at 95% accuracy on 45 unseen ones; in a backtest the riskiest 10% of neighbourhoods held 26% of the next quarter's failures. Started at Water AI Hackathon 2026, where I led a team of three. Python, Ollama, pandas. |
+| Mutfak Asistanı <sub>PRIVATE</sub> | Will catch hygiene and recipe mistakes in a kitchen through a camera and warn out loud. The voice recipe guide works; I am collecting data for the image recognition. Python, OpenCV, MediaPipe, Ollama. |
+| Charging cable carrier | TÜBİTAK 2209-A research proposal, November 2026, result pending. A modular carrier that lets wheelchair users move and plug in heavy fast-charging cables. I am the principal investigator and simulated the forces in Python. |
+| Haydi Zeytine <sub>PRIVATE</sub> | Mobile management game about the Aegean olive harvest. Prototype. Godot 4, GDScript. |
 | [Course Registration System](https://github.com/kutsibalci/Course-Registration-System) | ASP.NET Core MVC app for course applications. Writing tests for it found five real defects, among them an admin area with no `[Authorize]` and plaintext passwords. |
-| Sefer Defteri <sub>PRIVATE</sub> | The driver's side of the accounting system. An early Expo skeleton with on-device SQLite; not in use yet. |
+| Sefer Defteri <sub>PRIVATE</sub> | The driver's side of the accounting program. An early Expo skeleton with on-device SQLite; not in use yet. |
 | Minik Masal <sub>PRIVATE</sub> | Audio story player for small children, with a parent gate. Written twice: Flutter and Expo. |
 | Business Directory API <sub>PRIVATE</sub> | FastAPI service collecting business listings by province. Paginated endpoints, Alembic migrations, spreadsheet export. |
 | Pansuman Simulator <sub>PRIVATE</sub> | Unity training simulator for wound dressing. In progress. |
@@ -116,7 +128,7 @@ outcome.
 ## Stack
 
 <div align="center">
-  <img src="./assets/stack.svg" alt="Stack: languages, backend, data and messaging, mobile, real-time and infrastructure" width="100%" />
+  <img src="./assets/stack.svg" alt="Stack: languages, backend, data and messaging, web and mobile, infrastructure" width="100%" />
 </div>
 
 <br>
@@ -125,7 +137,7 @@ outcome.
 
 <div align="center">
 
-**[balcihkutsi@gmail.com](mailto:balcihkutsi@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/h%C3%BCseyinkutsibalci/)**
+**[Portfolio](https://kutsibalci.github.io)** · **[balcihkutsi@gmail.com](mailto:balcihkutsi@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/h%C3%BCseyinkutsibalci/)**
 
 <sub>Eskişehir, Türkiye · open to on-site, hybrid and remote</sub>
 

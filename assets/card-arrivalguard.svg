@@ -40,13 +40,13 @@
 
     <text class="r d2" x="24" y="92" font-size="10.5" fill="#8792a2">Guards a medical tourist from landing to the clinic door.</text>
     <text class="r d2" x="24" y="109" font-size="10.5" fill="#8792a2">Silence before meeting the driver is an alarm; after, a SIM.</text>
-    <text class="r d3" x="24" y="126" font-size="10.5" fill="#8792a2">Live Nokia events drove the case agent. No location history.</text>
+    <text class="r d3" x="24" y="126" font-size="10.5" fill="#8792a2">Case flow verified on Nokia's simulator. No location history.</text>
 
     <g class="r d4" font-size="9" fill="#8792a2">
       <rect x="24" y="142" width="55" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="51.5" y="155.5" text-anchor="middle">Python</text>
       <rect x="85" y="142" width="60" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="115" y="155.5" text-anchor="middle">FastAPI</text>
       <rect x="151" y="142" width="55" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="178.5" y="155.5" text-anchor="middle">CAMARA</text>
-      <rect x="212" y="142" width="71" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="247.5" y="155.5" text-anchor="middle">149 tests</text>
+      <rect x="212" y="142" width="71" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="247.5" y="155.5" text-anchor="middle">152 tests</text>
       <rect x="289" y="142" width="60" height="20" rx="10" fill="#12151b" stroke="#232a33"/><text x="319" y="155.5" text-anchor="middle">90% cov</text>
     </g>
   </g>
